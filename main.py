@@ -1,4 +1,4 @@
-"""The instant noodles' own Yelp review of their 2am regular: tired-critic voice, stdlib only, deterministic."""
+"""Instant noodles review their 2am regular, Yelp-style: tired critic, stdlib only, deterministic."""
 import os
 
 LINE = "Two stars. He seasoned me with panic, ate standing over the sink, and whispered 'one more episode' to a deadline that was already awake."
